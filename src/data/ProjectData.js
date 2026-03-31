@@ -1,0 +1,66 @@
+// src/data/projectData.js
+export const ProjectData = [
+    {
+        title: "O2 Power - Rajasthan",
+        sector: "Land & Liaisoning",
+        location: "Nimba, Jaisalmer",
+        value: "1600 ACRE - 450MW",
+        details: "Land Lease and Liaisoning for 1600 acre.",
+    },
+    {
+        title: "Renew Power - Rajasthan",
+        sector: "Land & Liaisoning",
+        location: "Nimba, Jaisalmer",
+        value: "1200 ACRE - 500MW",
+        details: "Land Lease and Liaisoning for 1200 acre.",
+    },
+    {
+        title: "Adani Green Energy - Rajasthan",
+        sector: "Land & Liaisoning",
+        location: "Dawada, Jaisalmer",
+        value: "800 ACRE - 500MW",
+        details: "Land Lease and Liaisoning for 800 acre.",
+    },
+    {
+        title: "ACME Solar - Rajasthan",
+        sector: "Land & Liaisoning",
+        location: "Pokhran, Jaisalmer",
+        value: "800 ACRE - 1200MW",
+        details: "Land Lease and Liaisoning for 800 acre.",
+    },
+    {
+        title: "Inox Wind - Rajasthan",
+        sector: "Land & Liaisoning",
+        location: "Dangri, Jaisalmer",
+        value: "600 ACRE - 300MW",
+        details: "Land Lease and Liaisoning for 600 acre.",
+    },
+    {
+        title: "Adani Green Energy - Rajasthan",
+        sector: "Land & Liaisoning",
+        location: "Ramgarh, Jaisalmer",
+        value: "312 ACRE - 565MW",
+        details: "Land Lease and Liaisoning for 312 acre.",
+    },
+    {
+        title: "Adani Green Energy Ltd. - 2025-26",
+        sector: "Renewable EPC",
+        location: "Rajasthan",
+        value: "450+ CR. (EXPECTED)",
+        details: "BESS- PSS09, PSS11, PSS12; 320 MW EPC Baiya Rajasthan; Adani Green PSS Civil Work (PSS11, PSS12, PSS15, PSS18, NHPC); Phase 3 Wind Foundation 60NOS; 320 MW EPC Guddi Rajasthan; EPC Wind including Land, Liaisoning, 33KV Transmission Line & WTG Erection.",
+    },
+    {
+        title: "Adani Green Energy Ltd. - 2024-25",
+        sector: "Renewable EPC",
+        location: "Rajasthan",
+        value: "282 CR.",
+        details: "442 MW EPC Project Khavda; 425 MW EPC Project Khavda; Adani Green PSS Civil Work; Phase 2 Wind Foundation 40NOS; Battery Energy Storage System; Statcom CRB Building Nimba; EPC Wind including Land, Liaisoning, 33KV Transmission Line & WTG Erection.",
+    },
+    {
+        title: "Renew Power - 2023-24",
+        sector: "Renewable Civil",
+        location: "Rajasthan",
+        value: "Various",
+        details: "15000 CUM RMC Supply Piling, Road, Boundary Wall Work; Solar Work (A2, Plot S8, Plot A4, Plot A5).",
+    },
+];
