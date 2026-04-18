@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import { useNavigate, useLocation } from 'react-router-dom';
-import MainLogo from '../assets/MainLogo.png';
+import MainLogo from '../assets/logo.jpg';
 import ContactFormModal from './CreateFormModal';
 
 const servicesItems = [
@@ -65,10 +65,10 @@ const SharedNavbar = () => {
     <>
       <nav className="bg-white shadow-md relative z-50">
         <div className="max-w-8xl mx-auto px-4 sm:px-6 lg:px-16 xl:px-[107px]">
-          <div className="flex justify-between items-center py-4">
+          <div className="flex justify-between items-center py-2">
             {/* Logo */}
             <div className="flex-shrink-0 cursor-pointer" onClick={() => navigate('/')}>
-              <img src={MainLogo} alt="MS Chouhan Logo" className="h-10 object-contain" />
+              <img src={MainLogo} alt="MS Chouhan Logo" className="h-14 w-auto object-contain" />
             </div>
 
             {/* Desktop Menu */}
@@ -80,8 +80,8 @@ const SharedNavbar = () => {
                 <button
                   onClick={() => setIsServicesOpen((v) => !v)}
                   className={`flex items-center gap-1 text-sm font-medium transition-colors duration-200 whitespace-nowrap ${location.pathname === '/services'
-                      ? 'text-[#007FBE] font-semibold'
-                      : 'text-[#212529]/70 hover:text-[#007FBE]'
+                    ? 'text-[#007FBE] font-semibold'
+                    : 'text-[#212529]/70 hover:text-[#007FBE]'
                     }`}
                 >
                   Services

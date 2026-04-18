@@ -2,21 +2,21 @@ import React from 'react';
 import SharedNavbar from '../components/SharedNavbar';
 import Footer from '../components/Footer';
 
-// Local logo imports from assets
-import adaniLogo      from '../assets/adani.jpg';
-import acmeLogo       from '../assets/acme.jpg';
-import serentica      from '../assets/serentica.jpg';
-import sterliteLogo   from '../assets/sterlite.jpg';
-import inoxLogo       from '../assets/inoxwind.jpg';
-import ntpcLogo       from '../assets/ntpc.jpg';
-import windWorldLogo  from '../assets/wind world.jpg';
-import renewLogo      from '../assets/renew power.jpg';
-import powergridLogo  from '../assets/powergrid.jpg';
-import suzlonLogo     from '../assets/suzlon.jpg';
-import bhelLogo       from '../assets/bhel.jpg';
-import geLogo         from '../assets/ge.jpg';
-import o2Logo         from '../assets/power.jpg';
-import tataLogo       from '../assets/tata power.jpg';
+// Local logo imports from LOGO ALL assets folder (SVG)
+import adaniLogo      from '../assets/LOGO ALL/ADANI RENWEBLE LOGO .svg';
+import acmeLogo       from '../assets/LOGO ALL/ACME LOGO .svg';
+import serentica      from '../assets/LOGO ALL/SERNTICA LOGO .svg';
+import sterliteLogo   from '../assets/LOGO ALL/STERLITE POWER LOGO .svg';
+import inoxLogo       from '../assets/LOGO ALL/INOX WIND LOGO .svg';
+import ntpcLogo       from '../assets/LOGO ALL/NTPC.svg';
+import windWorldLogo  from '../assets/LOGO ALL/WIND WORLD LOGO .svg';
+import renewLogo      from '../assets/LOGO ALL/RENEW POWER .svg';
+import powergridLogo  from '../assets/LOGO ALL/POWERGRID LOGO .svg';
+import suzlonLogo     from '../assets/LOGO ALL/SUZLON LOGO .svg';
+import bhelLogo       from '../assets/LOGO ALL/BHEL LOGO .svg';
+import geLogo         from '../assets/LOGO ALL/GE POWER LOGO.svg';
+import o2Logo         from '../assets/LOGO ALL/02 POWER .svg';
+import tataLogo       from '../assets/LOGO ALL/TATA POWER LOGO .svg';
 
 const clients = [
   { name: 'Adani Renewables',    sub: 'Adani Green Energy Ltd.',      logo: adaniLogo,     color: '#0072C6' },
